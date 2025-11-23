@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicio Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        .hero{
+            background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092')center/cover no-repeat;
+            height: 90vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color:white;
+            position: relative;
+        }
+
+        .hero::after{
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+        }
+
+        .hero-content{
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <!----------NAVBAR------------>
+    <nav class="navbar navbar-expand-Ig navbar-dark bg-dark py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">Delicio Restaurant</a>
+            <button class="navbar-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#about us">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--------HERO SECTION-------->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="display-3 fw-bold">Taste the Difference</h1>
+            <p class="lead mb-4">Where FLAVORS meets PASSION.</p>
+            <a href="#menu" class="btn btn-primary btn-Ig">Explore Menue</a>
+        </div>
+    </section>
+
+
+    <!--------MENU SECTION-------->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Our Menu</h2>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card">
+                       <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" class="card-img-top" alt="Dish 1">
+                       <div class="card-body">
+                        <h5 class="card title">Grilled Steak</h5>
+                        <p class="card-text">Tender juicy steak grilled to perfection.</p>
+                        <p class="fw-bold">$25.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2" class="card-img-top" alt="Dish 2">
+                <div class="card-body">
+                    <h5 class="card-title">Pasta Alfredo</h5>
+                    <p>Creamy Alfredo Pasta topped with parmesan.</p>
+                    <p class="fw-bold">$15.50</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" 
+                class="card-img-top" alt="Dish 3">
+                <div class="card-body">
+                    <h5 class="card-title">Chicken Salad</h5>
+                    <p class="card-text">Fresh green with grilled Chicken and vinaigrette.</p>
+                    <p class="fw-bold">$12.99</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--------ABOUT SECTION------->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-item-center g-4">
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5"
+                    class="img-fluid round" alt="Restaurant">
+                </div>
+
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3">About US</h2>
+                    <p>Delicio is a family-owned restaurant serving dishes crafted with passion,love, and the freshest ingredients. our goal is simple: delicious food, warm hospitality, and unforgettable dinning experiences.
+                    </p>   
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!------CONTACT SECTION------->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold">Contact Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-control">
+                        </div>
+
+
+                        <div class="mb-3">
+                            <label class="form-label">email</label>
+                            <input type="email" class="form-control">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" row="4"></textarea>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!---------FOOTER------------->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Delicio Restaurant. All Rights Reserved.</p>
+        <div>
+            <i class="bi bi-facebook mx-2"></i>
+            <i class="bi bi-instagram mx-2"></i>
+            <i class="bi bi-twitter mx-2"></i>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</body>
+</html>
